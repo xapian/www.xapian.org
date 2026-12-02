@@ -18,7 +18,7 @@
 
 <li> Free Software/Open Source - licensed under the GPL.
 
-<li> Supports Unicode 9.0 (including codepoints beyond the BMP), and stores
+<li> Supports Unicode 17.0.0 (including codepoints beyond the BMP), and stores
 indexed text in UTF-8.
 
 <li> <a
@@ -58,10 +58,10 @@ categorise documents, etc.
   Irish, Italian, Lithuanian, Nepali, Norwegian, Portuguese, Romanian,
   Russian, Spanish, Swedish, Tamil and Turkish.
 
-<li> Wildcard search is supported (e.g. "xap*").
+<li> Wildcard search is supported (e.g. <tt>xap*</tt>, <tt>w?ldc*d</tt>).
   
-<li> Synonyms are supported, both explicitly (e.g. "~cash") and as an automatic
-  form of query expansion.
+<li> Synonyms are supported, both explicitly (e.g. <tt>~cash</tt>) and as an
+  automatic form of query expansion.
 
 <li> Dynamically generated snippets from matching documents can be generated,
   with matching words, phrases and wildcards highlighted.
@@ -94,9 +94,12 @@ a larger application - an indexing and CGI search application called Omega:</p>
   Microsoft Word/Excel/Powerpoint/Publisher/Visio/Works/XPS,
   Microsoft Outlook saved messages,
   Apple iWork,
-  Word Perfect, AbiWord, RTF, DVI, Perl POD documentation, CSV, SVG,
+  Word Perfect, AbiWord, CorelDraw, RTF, DVI,
+  EPUB and some other e-book formats,
+  Perl POD documentation, CSV, SVG,
   reStructured text, markdown, MAFF, MHTML, ATOM feeds, dejavu, RFC822 mail
-  messages (.eml), vCard, RPM packages, Debian packages, and plain text.
+  messages (.eml), vCard, image text using OCR, metadata from media file
+  format, RPM packages, Debian packages, and plain text.
   Adding support for indexing other formats is easy where conversion filters
   are available.
 
