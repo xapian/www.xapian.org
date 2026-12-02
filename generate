@@ -21,10 +21,10 @@ my $vars = {
 	{
 	    branch => '2',
 	    status => 'stable',
-	    version => '2.1.0',
-	    release_date => '2026-08-13',
+	    version => '2.2.0',
+	    release_date => '2026-12-02',
 	    extension => 'tar.xz',
-	    announce => 'https://lists.mythic-beasts.com/mailman3/hyperkitty/list/xapian-discuss@lists.xapian.org/message/7NHGYUDP4P24KCX6IRKXQRJULWBZFFTL/'
+	    #	    announce => 'https://lists.mythic-beasts.com/mailman3/hyperkitty/list/xapian-discuss@lists.xapian.org/message/7NHGYUDP4P24KCX6IRKXQRJULWBZFFTL/'
 	},
 	{
 	    branch => '1.4',
