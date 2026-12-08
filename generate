@@ -22,7 +22,7 @@ my $vars = {
 	    branch => '2',
 	    status => 'stable',
 	    version => '2.2.1',
-	    release_date => '2026-12-02',
+	    release_date => '2026-12-08',
 	    extension => 'tar.xz',
 	    announce => 'https://lists.xapian.org/mailman3/hyperkitty/list/xapian-discuss@lists.xapian.org/thread/LJMPCIZZQ37LO5QOBIYX64DELUKET6M6/'
 	},
